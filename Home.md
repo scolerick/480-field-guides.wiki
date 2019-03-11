@@ -2,6 +2,12 @@ Welcome to the 480-field-guides wiki!
 
 #Notes
 
+Government wants to give deductions that better the community
+
+How am I spending my money? How can what I'm spending reduce my taxes?
+
+
+
 # Checklist
 
 *[] 
